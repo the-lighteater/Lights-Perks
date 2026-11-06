@@ -1,12 +1,15 @@
 package dot.lighteater.lights_perks;
 
 import com.mojang.logging.LogUtils;
+import dot.lighteater.lights_perks.block.ModBlocks;
+import dot.lighteater.lights_perks.block.entity.ModBlockEntities;
 import dot.lighteater.lights_perks.item.LoadItems;
 import dot.lighteater.lights_perks.item.ModCreativeModTabs;
 import dot.lighteater.lights_perks.item.ModItems;
 import dot.lighteater.lights_perks.loot.ModLootModifiers;
 import dot.lighteater.lights_perks.menu.ModMenus;
 import dot.lighteater.lights_perks.perk.PerkLoader;
+import dot.lighteater.lights_perks.recipe.ModRecipes;
 import dot.lighteater.lights_perks.skill.SkillLoader;
 import dot.lighteater.lights_perks.skill.SkillRuntimeLoader;
 import dot.lighteater.lights_perks.item_config.ItemConfigLoader;
@@ -49,6 +52,11 @@ public class LightsPerks
 
         ModCreativeModTabs.register(modEventBus);
         ModItems.register(modEventBus);
+
+        ModBlocks.register(modEventBus);
+        ModBlockEntities.register(modEventBus);
+
+        ModRecipes.register(modEventBus);
 
         ModLootModifiers.register(modEventBus);
 

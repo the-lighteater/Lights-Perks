@@ -1,15 +1,19 @@
 package dot.lighteater.lights_perks.item;
 
 import dot.lighteater.lights_perks.LightsPerks;
-import dot.lighteater.lights_perks.item.custom.PerkItem;
+import dot.lighteater.lights_perks.item.custom.*;
+import dot.lighteater.lights_perks.item.custom.artian.ArtianSwordItem;
+import dot.lighteater.lights_perks.util.ModItemTags;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.*;
 import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.fml.ModList;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 
 import java.util.List;
+import java.util.Map;
 
 
 public class ModItems {
@@ -74,8 +78,76 @@ public class ModItems {
     public static final RegistryObject<Item> VOID_CLEANSED_PERK = ITEMS.register("void_cleansed_perk",
             () -> new PerkItem(new Item.Properties(), new ResourceLocation(LightsPerks.MODID, "void_cleansed_perk")));
 
-    public static void register(IEventBus eventBus) {
+    public static final RegistryObject<Item> APPRAISAL_POUCH_1 = ITEMS.register("appraisal_pouch_1",
+            () -> new AppraisalItem(new Item.Properties().stacksTo(16).rarity(Rarity.COMMON), ModItems.TORN_POUCH));
 
+    public static final RegistryObject<Item> APPRAISAL_POUCH_2 = ITEMS.register("appraisal_pouch_2",
+            () -> new AppraisalItem(new Item.Properties().stacksTo(16).rarity(Rarity.UNCOMMON), ModItems.MUDDIED_POUCH));
+
+    public static final RegistryObject<Item> APPRAISAL_POUCH_3 = ITEMS.register("appraisal_pouch_3",
+            () -> new AppraisalItem(new Item.Properties().stacksTo(16).rarity(Rarity.RARE), ModItems.OLD_POUCH));
+
+    public static final RegistryObject<Item> APPRAISAL_POUCH_4 = ITEMS.register("appraisal_pouch_4",
+            () -> new AppraisalItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), ModItems.ANCIENT_POUCH));
+
+    public static final RegistryObject<Item> APPRAISAL_ARTIAN =
+            ITEMS.register("appraisal_artian",
+                    () -> new AppraisalItem(
+                            new Item.Properties()
+                                    .stacksTo(16)
+                                    .rarity(Rarity.RARE),
+                            ModItemTags.ARTIAN_PIECES
+                    ));
+
+    public static final RegistryObject<Item> ARTIAN_BLADE_RAW = ITEMS.register("artian_blade_raw",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Raw"));
+
+    public static final RegistryObject<Item> ARTIAN_WIRE_RAW = ITEMS.register("artian_wire_raw",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Raw"));
+
+    public static final RegistryObject<Item> ARTIAN_DEVICE_RAW = ITEMS.register("artian_device_raw",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Raw"));
+
+    public static final RegistryObject<Item> ARTIAN_TUBE_RAW = ITEMS.register("artian_tube_raw",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Raw"));
+
+    public static final RegistryObject<Item> ARTIAN_BLADE_CRIT = ITEMS.register("artian_blade_crit",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Crit"));
+
+    public static final RegistryObject<Item> ARTIAN_WIRE_CRIT = ITEMS.register("artian_wire_crit",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Crit"));
+
+    public static final RegistryObject<Item> ARTIAN_DEVICE_CRIT = ITEMS.register("artian_device_crit",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Crit"));
+
+    public static final RegistryObject<Item> ARTIAN_TUBE_CRIT = ITEMS.register("artian_tube_crit",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Crit"));
+
+    public static final RegistryObject<Item> APPRAISAL_BAG = ITEMS.register("appraisal_bag",
+            () -> new AppraisalBagItem(new Item.Properties().stacksTo(1)));
+
+    public static final RegistryObject<Item> TORN_POUCH = ITEMS.register("torn_pouch",
+            () -> new PouchItem(new Item.Properties().stacksTo(1).rarity(Rarity.COMMON), 1));
+
+    public static final RegistryObject<Item> MUDDIED_POUCH = ITEMS.register("muddied_pouch",
+            () -> new PouchItem(new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON), 2));
+
+    public static final RegistryObject<Item> OLD_POUCH = ITEMS.register("old_pouch",
+            () -> new PouchItem(new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 3));
+
+    public static final RegistryObject<Item> ANCIENT_POUCH = ITEMS.register("ancient_pouch",
+            () -> new PouchItem(new Item.Properties().stacksTo(1).rarity(Rarity.EPIC), 4));
+
+    public static final RegistryObject<Item> ARTIAN_SWORD =
+            ITEMS.register("artian_sword",
+                    () -> new ArtianSwordItem(
+                            Tiers.IRON,
+                            3,
+                            -2.4F,
+                            new Item.Properties()
+                    ));
+
+    public static void register(IEventBus eventBus) {
         LoadItems.register(eventBus, ITEMS);
         ITEMS.register(eventBus);
     }

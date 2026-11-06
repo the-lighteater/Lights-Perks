@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "lights_perks:torn_pouch",
+    "lights_perks:muddied_pouch",
+    "lights_perks:old_pouch",
+    "lights_perks:ancient_pouch"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "type": "lights_perks:artian_station",
+
+  "artian": [
+    { "tag": "lights_perks:artian_blades" },
+    { "tag": "lights_perks:artian_devices" },
+    { "tag": "lights_perks:artian_wires" },
+    { "tag": "lights_perks:artian_tubes" }
+  ],
+
+  "costs": [
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:diamond"
+      },
+      "count": 1
+    }
+  ],
+
+  "result": {
+    "item": "lights_perks:artian_sword",
+    "count": 1
+  }
+}

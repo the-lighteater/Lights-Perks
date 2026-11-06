@@ -28,11 +28,46 @@
   "item.lights_perks.resuscitate_perk": "Resuscitate Perk",
   "item.lights_perks.void_cleansed_perk": "Void Cleansed Perk",
 
-
   "key.categories.lights_perks": "Light's Perks Keybinds",
 
   "key.lights_perks.open_perks": "Opening Perk Menu",
   "key.lights_perks.perk_submenu": "Opening Skills Submenu",
+
+  "curios.identifier.pouch": "Pouch",
+
+  "item.lights_perks.torn_pouch": "Torn Curios Pouch",
+  "item.lights_perks.muddied_pouch": "Muddied Curios Pouch",
+  "item.lights_perks.old_pouch": "Old Curios Pouch",
+  "item.lights_perks.ancient_pouch": "Ancient Curios Pouch",
+
+  "item.lights_perks.appraisal_pouch_1": "Unknown Pouch",
+  "item.lights_perks.appraisal_pouch_2": "Unknown Pouch",
+  "item.lights_perks.appraisal_pouch_3": "Unknown Pouch",
+  "item.lights_perks.appraisal_pouch_4": "Unknown Pouch",
+
+  "item.lights_perks.appraisal_bag": "Appraisal Bag",
+
+  "jei_compat.lights_perks.artian_station": "Artian Forging",
+
+  "block.lights_perks.artian_station_block": "Artian Station",
+
+  "item.lights_perks.appraisal_artian": "Unknown Piece",
+
+  "item.lights_perks.artian_blade_crit": "Artian Blade",
+  "item.lights_perks.artian_blade_raw": "Artian Blade",
+
+  "item.lights_perks.artian_wire_crit": "Artian Wire",
+  "item.lights_perks.artian_wire_raw": "Artian Wire",
+
+  "item.lights_perks.artian_tube_crit": "Artian Tube",
+  "item.lights_perks.artian_tube_raw": "Artian Tube",
+
+  "item.lights_perks.artian_device_crit": "Artian Device",
+  "item.lights_perks.artian_device_raw": "Artian Device",
+
+  "block.lights_perks.appraisal_station": "Appraisal Station",
+  "block.lights_perks.appraisal_station_block": "Appraisal Station",
+  "container.lights_perks.appraisal_bag": "Appraisal Bag",
 
   "creativetab.lights_perks": "Light's Perks"
 }

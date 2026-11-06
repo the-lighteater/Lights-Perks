@@ -1,0 +1,24 @@
+{
+  "values": [
+    "lights_perks:artian_device_raw",
+    "lights_perks:artian_wire_raw",
+    "lights_perks:artian_blade_raw",
+    "lights_perks:artian_tube_raw",
+    {
+      "id": "lights_perks:artian_device_crit",
+      "required": false
+    },
+    {
+      "id": "lights_perks:artian_wire_crit",
+      "required": false
+    },
+    {
+      "id": "lights_perks:artian_blade_crit",
+      "required": false
+    },
+    {
+      "id": "lights_perks:artian_tube_crit",
+      "required": false
+    }
+  ]
+}

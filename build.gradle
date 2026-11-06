@@ -188,10 +188,14 @@ dependencies {
     // at runtime, use the full JEI jar for Forge
     runtimeOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-forge:${jei_version}"))
 
-    // Compile against only the API artifact
-//    compileOnly(fg.deobf("top.theillusivec4.curios:curios-forge:${curios_version}:api"))
-//    // Use the full Curios API jar at runtime
-//    runtimeOnly(fg.deobf("top.theillusivec4.curios:curios-forge:${curios_version}"))
+    implementation fg.deobf("curse.maven:curios-309927:6418456")
+
+    implementation fg.deobf("curse.maven:irons-spells-n-spellbooks-855414:8680180")
+    implementation fg.deobf("curse.maven:geckolib-388172:8285794")
+    implementation fg.deobf("curse.maven:irons-lib-1492763:9328058")
+    implementation fg.deobf("curse.maven:playeranimator-658587:4587214")
+
+    compileOnly fg.deobf("curse.maven:artifacts-312353:7903806")
 
     compileOnly(fg.deobf("curse.maven:create-328085:6641603"))
     compileOnly(fg.deobf("curse.maven:create-688231:6963175"))
@@ -211,7 +215,6 @@ dependencies {
 //    compileOnly(fg.deobf("curse.maven:patchouli-306770:6164575"))
 //    compileOnly(fg.deobf("curse.maven:goetycataclysm-1224214:6723713"))
 //
-//    compileOnly(fg.deobf("curse.maven:geckolib-388172:6920925"))
 //
     compileOnly(fg.deobf("curse.maven:alexscaves-924854:5848216"))
     compileOnly(fg.deobf("curse.maven:citadel-331936:6702068"))
@@ -229,8 +232,8 @@ dependencies {
 //    implementation fg.deobf("curse.maven:scorched-guns-802940:7232063")
 //    implementation fg.deobf("curse.maven:framework-549225:6531428")
 //
-//    implementation fg.deobf("curse.maven:apothic-attributes-898963:5634071")
-//    implementation fg.deobf("curse.maven:placebo-283644:6274231")
+    implementation fg.deobf("curse.maven:apothic-attributes-898963:5634071")
+    implementation fg.deobf("curse.maven:placebo-283644:6274231")
 //
 //    implementation fg.deobf("curse.maven:terramity-1084134:6054971")
 //    implementation fg.deobf("curse.maven:patchouli-306770:6164575")
@@ -244,14 +247,13 @@ dependencies {
     runtimeOnly(fg.deobf("curse.maven:create-328085:6641603"))
     runtimeOnly(fg.deobf("curse.maven:create-688231:6963175"))
 //    runtimeOnly(fg.deobf("curse.maven:myf-409371:6816822"))
-//    runtimeOnly(fg.deobf("curse.maven:cataclysm-551586:6906993"))
-//    runtimeOnly(fg.deobf("curse.maven:cataclysm-1001614:5922047"))
+    runtimeOnly(fg.deobf("curse.maven:cataclysm-551586:6906993"))
+    runtimeOnly(fg.deobf("curse.maven:cataclysm-1001614:5922047"))
     runtimeOnly(fg.deobf("curse.maven:iceandfire-264231:5633453"))
 //
 //    runtimeOnly(fg.deobf("curse.maven:soulfire-662413:6248077"))
 //    runtimeOnly(fg.deobf("curse.maven:cobweb-968456:6089406"))
 //
-//    runtimeOnly(fg.deobf("curse.maven:geckolib-388172:6920925"))
 //
     runtimeOnly(fg.deobf("curse.maven:alexscaves-924854:5848216"))
     runtimeOnly(fg.deobf("curse.maven:citadel-331936:6702068"))
