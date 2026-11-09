@@ -26,43 +26,67 @@ public class ModItemTagGenerator extends ItemTagsProvider {
         this.tag(ModItemTags.ARTIAN_BLADES)
                 .add(ModItems.ARTIAN_BLADE_RAW.get())
                 .addOptional(new ResourceLocation(
-                        "lights_perks", "artian_blade_crit"
+                        "lights_perks", "artian_blade_critical_chance"
+                ))
+                .addOptional(new ResourceLocation(
+                        "lights_perks", "artian_blade_critical_damage"
                 ));
 
         this.tag(ModItemTags.ARTIAN_TUBES)
-                .add(ModItems.ARTIAN_TUBE_RAW.get())
+                .add(ModItems.ARTIAN_TUBES_RAW.get())
                 .addOptional(new ResourceLocation(
-                        "lights_perks", "artian_tube_crit"
+                        "lights_perks", "artian_tubes_critical_chance"
+                ))
+                .addOptional(new ResourceLocation(
+                        "lights_perks", "artian_tubes_critical_damage"
                 ));
 
         this.tag(ModItemTags.ARTIAN_WIRES)
                 .add(ModItems.ARTIAN_WIRE_RAW.get())
                 .addOptional(new ResourceLocation(
-                        "lights_perks", "artian_wire_crit"
+                        "lights_perks", "artian_wire_critical_chance"
+                ))
+                .addOptional(new ResourceLocation(
+                "lights_perks", "artian_wire_critical_damage"
                 ));
 
         this.tag(ModItemTags.ARTIAN_DEVICES)
                 .add(ModItems.ARTIAN_DEVICE_RAW.get())
                 .addOptional(new ResourceLocation(
-                        "lights_perks", "artian_device_crit"
+                        "lights_perks", "artian_device_critical_chance"
+                ))
+                .addOptional(new ResourceLocation(
+                        "lights_perks", "artian_device_critical_damage"
                 ));
 
         this.tag(ModItemTags.ARTIAN_PIECES)
                 .add(ModItems.ARTIAN_DEVICE_RAW.get())
                 .add(ModItems.ARTIAN_WIRE_RAW.get())
                 .add(ModItems.ARTIAN_BLADE_RAW.get())
-                .add(ModItems.ARTIAN_TUBE_RAW.get())
+                .add(ModItems.ARTIAN_TUBES_RAW.get())
                 .addOptional(new ResourceLocation(
-                        "lights_perks", "artian_device_crit"
+                        "lights_perks", "artian_device_critical_chance"
                 ))
                 .addOptional(new ResourceLocation(
-                        "lights_perks", "artian_wire_crit"
+                        "lights_perks", "artian_wire_critical_chance"
                 ))
                 .addOptional(new ResourceLocation(
-                        "lights_perks", "artian_blade_crit"
+                        "lights_perks", "artian_blade_critical_chance"
                 ))
                 .addOptional(new ResourceLocation(
-                        "lights_perks", "artian_tube_crit"
+                        "lights_perks", "artian_tubes_critical_chance"
+                ))
+                .addOptional(new ResourceLocation(
+                        "lights_perks", "artian_device_critical_damage"
+                ))
+                .addOptional(new ResourceLocation(
+                        "lights_perks", "artian_wire_critical_damage"
+                ))
+                .addOptional(new ResourceLocation(
+                        "lights_perks", "artian_blade_critical_damage"
+                ))
+                .addOptional(new ResourceLocation(
+                        "lights_perks", "artian_tubes_critical_damage"
                 ));
     }
 }

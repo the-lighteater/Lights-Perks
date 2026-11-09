@@ -2,6 +2,7 @@ package dot.lighteater.lights_perks.datagen;
 
 import dot.lighteater.lights_perks.LightsPerks;
 import dot.lighteater.lights_perks.item.ModItems;
+import dot.lighteater.lights_perks.item.custom.ArtianPieceItem;
 import dot.lighteater.lights_perks.item.custom.PerkItem;
 import dot.lighteater.lights_perks.item.custom.PouchItem;
 import net.minecraft.data.PackOutput;
@@ -60,11 +61,40 @@ public class ModItemModelProvider extends ItemModelProvider {
             simpleItem(ModItems.MAXIMUM_MIGHT_PERK);
             simpleItem(ModItems.RESUSCITATE_PERK);
             simpleItem(ModItems.VOID_CLEANSED_PERK);
+
+            for (RegistryObject<Item> item : ModItems.ITEMS.getEntries()) {
+                if (item.get() instanceof ArtianPieceItem)
+                    simpleArtianItem(item);
+            }
     }
 
     private ItemModelBuilder simpleItem(RegistryObject<Item> item) {
         return withExistingParent(item.getId().getPath(),
                 new ResourceLocation("item/generated")).texture("layer0",
                 new ResourceLocation(LightsPerks.MODID, "item/" + item.getId().getPath()));
+    }
+
+    private ItemModelBuilder simpleArtianItem(RegistryObject<Item> item) {
+
+        String itemName = item.getId().getPath();
+
+        String textureName;
+
+        if (itemName.startsWith("artian_blade_")) textureName = "artian_blade";
+        else if (itemName.startsWith("artian_wire_")) textureName = "artian_wire";
+        else if (itemName.startsWith("artian_device_")) textureName = "artian_device";
+        else if (itemName.startsWith("artian_tubes_")) textureName = "artian_tubes";
+        else textureName = itemName;
+
+        return withExistingParent(
+                itemName,
+                new ResourceLocation("item/generated")
+        ).texture(
+                "layer0",
+                new ResourceLocation(
+                        LightsPerks.MODID,
+                        "item/" + textureName
+                )
+        );
     }
 }

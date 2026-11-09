@@ -1,4 +1,4 @@
-package dot.lighteater.lights_perks.item.custom;
+package dot.lighteater.lights_perks.item.custom.artian;
 
 import net.minecraft.world.item.ItemStack;
 

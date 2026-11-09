@@ -2,7 +2,11 @@
   "values": [
     "lights_perks:artian_wire_raw",
     {
-      "id": "lights_perks:artian_wire_crit",
+      "id": "lights_perks:artian_wire_critical_chance",
+      "required": false
+    },
+    {
+      "id": "lights_perks:artian_wire_critical_damage",
       "required": false
     }
   ]

@@ -1,0 +1,11 @@
+{
+  "artianID": "raw",
+  "artianDisplay": "Raw",
+  "attributes" : [
+    {
+      "attrRL": "minecraft:generic.attack_damage",
+      "amount": 5.0,
+      "operation": "ADDITION"
+    }
+  ]
+}

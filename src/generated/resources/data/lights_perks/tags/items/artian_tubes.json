@@ -1,8 +1,12 @@
 {
   "values": [
-    "lights_perks:artian_tube_raw",
+    "lights_perks:artian_tubes_raw",
     {
-      "id": "lights_perks:artian_tube_crit",
+      "id": "lights_perks:artian_tubes_critical_chance",
+      "required": false
+    },
+    {
+      "id": "lights_perks:artian_tubes_critical_damage",
       "required": false
     }
   ]

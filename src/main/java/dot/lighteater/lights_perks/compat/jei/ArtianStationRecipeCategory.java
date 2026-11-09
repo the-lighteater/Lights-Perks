@@ -1,3 +1,4 @@
+
 package dot.lighteater.lights_perks.compat.jei;
 
 import dot.lighteater.lights_perks.block.ModBlocks;
@@ -25,12 +26,13 @@ public class ArtianStationRecipeCategory
         implements IRecipeCategory<ArtianStationRecipe> {
 
     private static final int WIDTH = 176;
-    private static final int HEIGHT = 72;
+    private static final int HEIGHT = 112;
 
     private final IDrawable background;
     private final IDrawable icon;
 
     public ArtianStationRecipeCategory(IGuiHelper guiHelper) {
+
         background = guiHelper.createBlankDrawable(WIDTH, HEIGHT);
 
         icon = guiHelper.createDrawableItemLike(
@@ -71,37 +73,51 @@ public class ArtianStationRecipeCategory
             ArtianStationRecipe recipe,
             IFocusGroup focuses
     ) {
-        // Four Artian ingredients.
+
+        // Artian pieces: diamond formation.
+        int[][] artianPositions = {
+                {42, 14}, // Top
+                {18, 36}, // Left
+                {66, 36}, // Right
+                {42, 58}  // Bottom
+        };
+
         for (int i = 0; i < 4; i++) {
+
             List<ItemStack> ingredientStacks = new ArrayList<>();
 
-            for (ItemStack stack : recipe.getArtianIngredients()
-                    .get(i).getItems()) {
+            for (ItemStack stack :
+                    recipe.getArtianIngredients().get(i).getItems()) {
+
                 ingredientStacks.add(stack.copy());
             }
 
             builder.addSlot(
                     RecipeIngredientRole.INPUT,
-                    5 + (i * 20),
-                    15
+                    artianPositions[i][0],
+                    artianPositions[i][1]
             ).addItemStacks(ingredientStacks);
         }
 
+        // Three cost slots in a horizontal row.
         int displayIndex = 0;
 
         for (CostRequirement cost : recipe.getCosts()) {
+
             List<ItemStack> costStacks = new ArrayList<>();
 
             for (ItemStack stack : cost.ingredient().getItems()) {
+
                 ItemStack copy = stack.copy();
                 copy.setCount(cost.count());
+
                 costStacks.add(copy);
             }
 
             builder.addSlot(
                     RecipeIngredientRole.INPUT,
-                    5 + (displayIndex * 20),
-                    51
+                    18 + (displayIndex * 24),
+                    90
             ).addItemStacks(costStacks);
 
             displayIndex++;
@@ -111,7 +127,7 @@ public class ArtianStationRecipeCategory
         builder.addSlot(
                 RecipeIngredientRole.OUTPUT,
                 145,
-                32
+                35
         ).addItemStack(recipe.getResult());
     }
 
@@ -123,48 +139,55 @@ public class ArtianStationRecipeCategory
             double mouseX,
             double mouseY
     ) {
+
+        var font = Minecraft.getInstance().font;
+
+        // Artian label.
         graphics.drawString(
-                Minecraft.getInstance().font,
+                font,
                 Component.literal("Artian"),
                 5,
-                3,
+                2,
                 0x404040,
                 false
         );
 
+        // Costs label.
         graphics.drawString(
-                Minecraft.getInstance().font,
+                font,
                 Component.literal("Costs"),
                 5,
-                39,
+                78,
                 0x404040,
                 false
         );
 
+        // Result label.
         graphics.drawString(
-                Minecraft.getInstance().font,
+                font,
                 Component.literal("Result"),
                 137,
-                14,
+                23,
                 0x404040,
                 false
         );
 
+        // Crafting duration.
         graphics.drawString(
-                Minecraft.getInstance().font,
+                font,
                 Component.literal("70 ticks"),
-                91,
-                45,
+                105,
+                68,
                 0x404040,
                 false
         );
 
-        // Simple arrow connecting ingredients to output.
+        // Arrow connecting ingredients to output.
         graphics.drawString(
-                Minecraft.getInstance().font,
+                font,
                 Component.literal("→"),
                 108,
-                33,
+                43,
                 0x404040,
                 false
         );

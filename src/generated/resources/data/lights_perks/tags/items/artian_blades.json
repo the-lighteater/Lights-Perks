@@ -2,7 +2,11 @@
   "values": [
     "lights_perks:artian_blade_raw",
     {
-      "id": "lights_perks:artian_blade_crit",
+      "id": "lights_perks:artian_blade_critical_chance",
+      "required": false
+    },
+    {
+      "id": "lights_perks:artian_blade_critical_damage",
       "required": false
     }
   ]

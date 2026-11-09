@@ -1,8 +1,7 @@
 package dot.lighteater.lights_perks.recipe;
 
-import dot.lighteater.lights_perks.item.custom.ArtianWeaponData;
+import dot.lighteater.lights_perks.item.custom.artian.ArtianWeaponData;
 import dot.lighteater.lights_perks.item.custom.IArtianItem;
-import dot.lighteater.lights_perks.recipe.ModRecipes;
 import net.minecraft.core.NonNullList;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.resources.ResourceLocation;
@@ -14,7 +13,6 @@ import net.minecraft.world.item.crafting.RecipeSerializer;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.level.Level;
 
-import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;

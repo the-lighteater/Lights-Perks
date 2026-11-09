@@ -100,28 +100,40 @@ public class ModItems {
                     ));
 
     public static final RegistryObject<Item> ARTIAN_BLADE_RAW = ITEMS.register("artian_blade_raw",
-            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Raw"));
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "raw"));
 
     public static final RegistryObject<Item> ARTIAN_WIRE_RAW = ITEMS.register("artian_wire_raw",
-            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Raw"));
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "raw"));
 
     public static final RegistryObject<Item> ARTIAN_DEVICE_RAW = ITEMS.register("artian_device_raw",
-            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Raw"));
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "raw"));
 
-    public static final RegistryObject<Item> ARTIAN_TUBE_RAW = ITEMS.register("artian_tube_raw",
-            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Raw"));
+    public static final RegistryObject<Item> ARTIAN_TUBES_RAW = ITEMS.register("artian_tubes_raw",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "raw"));
 
-    public static final RegistryObject<Item> ARTIAN_BLADE_CRIT = ITEMS.register("artian_blade_crit",
-            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Crit"));
+    public static final RegistryObject<Item> ARTIAN_BLADE_CRITICAL_DAMAGE = ITEMS.register("artian_blade_critical_damage",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "critical_damage"));
 
-    public static final RegistryObject<Item> ARTIAN_WIRE_CRIT = ITEMS.register("artian_wire_crit",
-            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Crit"));
+    public static final RegistryObject<Item> ARTIAN_WIRE_CRITICAL_DAMAGE  = ITEMS.register("artian_wire_critical_damage",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "critical_damage"));
 
-    public static final RegistryObject<Item> ARTIAN_DEVICE_CRIT = ITEMS.register("artian_device_crit",
-            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Crit"));
+    public static final RegistryObject<Item> ARTIAN_DEVICE_CRITICAL_DAMAGE  = ITEMS.register("artian_device_critical_damage",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "critical_damage"));
 
-    public static final RegistryObject<Item> ARTIAN_TUBE_CRIT = ITEMS.register("artian_tube_crit",
-            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "Crit"));
+    public static final RegistryObject<Item> ARTIAN_TUBES_CRITICAL_DAMAGE  = ITEMS.register("artian_tubes_critical_damage",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "critical_damage"));
+
+    public static final RegistryObject<Item> ARTIAN_BLADE_CRITICAL_CHANCE = ITEMS.register("artian_blade_critical_chance",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "critical_chance"));
+
+    public static final RegistryObject<Item> ARTIAN_WIRE_CRITICAL_CHANCE  = ITEMS.register("artian_wire_critical_chance",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "critical_chance"));
+
+    public static final RegistryObject<Item> ARTIAN_DEVICE_CRITICAL_CHANCE  = ITEMS.register("artian_device_critical_chance",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "critical_chance"));
+
+    public static final RegistryObject<Item> ARTIAN_TUBES_CRITICAL_CHANCE  = ITEMS.register("artian_tubes_critical_chance",
+            () -> new ArtianPieceItem(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC), "critical_chance"));
 
     public static final RegistryObject<Item> APPRAISAL_BAG = ITEMS.register("appraisal_bag",
             () -> new AppraisalBagItem(new Item.Properties().stacksTo(1)));

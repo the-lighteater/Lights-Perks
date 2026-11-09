@@ -1,6 +1,7 @@
 package dot.lighteater.lights_perks.block.entity;
 
 import dot.lighteater.lights_perks.item.custom.IArtianItem;
+import dot.lighteater.lights_perks.item.custom.artian.ArtianWeaponData;
 import dot.lighteater.lights_perks.menu.artian.ArtianStationMenu;
 import dot.lighteater.lights_perks.recipe.ArtianStationRecipe;
 import dot.lighteater.lights_perks.recipe.ModRecipes;
@@ -27,6 +28,9 @@ import net.minecraftforge.items.IItemHandler;
 import net.minecraftforge.items.ItemStackHandler;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
+
+import java.util.HashMap;
+import java.util.Map;
 
 public class ArtianStationBlockEntity extends BlockEntity implements MenuProvider {
 
@@ -338,14 +342,20 @@ public class ArtianStationBlockEntity extends BlockEntity implements MenuProvide
             return;
         }
 
-        // Prepare the output before changing the inventory.
         ItemStack result = recipe.getResult();
+
+        // Determine the Artian type before consuming the inputs.
+        String artianType = getCraftedArtianType();
+
+        // Store the inherited type on the crafted weapon.
+        ArtianWeaponData.setArtianType(result, artianType);
 
         processing = true;
 
         try {
             // Consume one item from each of the four Artian slots.
             for (int slot = 0; slot < ARTIAN_SLOTS; slot++) {
+
                 itemHandler.extractItem(slot, 1, false);
             }
 
@@ -383,6 +393,34 @@ public class ArtianStationBlockEntity extends BlockEntity implements MenuProvide
         activeRecipeId = null;
 
         setChanged();
+    }
+
+    private String getCraftedArtianType() {
+        Map<String, Integer> typeCounts = new HashMap<>();
+
+        for (int slot = 0; slot < ARTIAN_SLOTS; slot++) {
+            ItemStack stack = itemHandler.getStackInSlot(slot);
+
+            if (stack.isEmpty() || !(stack.getItem() instanceof IArtianItem artianItem)) {
+                continue;
+            }
+
+            String type = artianItem.getArtianType();
+
+            if (type == null || type.isBlank()) {
+                continue;
+            }
+
+            typeCounts.merge(type, 1, Integer::sum);
+        }
+
+        for (Map.Entry<String, Integer> entry : typeCounts.entrySet()) {
+            if (entry.getValue() >= 3) {
+                return entry.getKey();
+            }
+        }
+
+        return "Raw";
     }
 
     @Nullable

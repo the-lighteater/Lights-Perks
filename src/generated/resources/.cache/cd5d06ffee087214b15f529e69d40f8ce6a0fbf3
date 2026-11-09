@@ -1,6 +1,6 @@
-// 1.20.1	2026-11-05T16:01:30.0810927	Tags for minecraft:item mod id lights_perks
-3b52ee45c893ac28fcd24b13b09c7a37fbe4587e data/lights_perks/tags/items/artian_blades.json
-5898d3f4083a489a6b07122aa0126a284e026dff data/lights_perks/tags/items/artian_devices.json
-3be1fc95d7fd10d12fb8dafe350eba68be3cabe4 data/lights_perks/tags/items/artian_pieces.json
-e7705c68d0974ce7ebc67702aa40a293df28a388 data/lights_perks/tags/items/artian_tubes.json
-ab12d88b15cdbf869c1ea6720882a7a2db18b452 data/lights_perks/tags/items/artian_wires.json
+// 1.20.1	2026-11-06T17:00:23.1885254	Tags for minecraft:item mod id lights_perks
+c866635903d797902854f30225cfb072794dea8b data/lights_perks/tags/items/artian_blades.json
+044e32964e3ca2882ee66f4aeb482292bdfc1ec7 data/lights_perks/tags/items/artian_devices.json
+05cd36476a27a86367c416b60de7d21a82d4a223 data/lights_perks/tags/items/artian_pieces.json
+b85043b100fc0fd16158b04df96a936212b0d9f8 data/lights_perks/tags/items/artian_tubes.json
+5eec364e781b7b0e65137625af06c0459d918bad data/lights_perks/tags/items/artian_wires.json

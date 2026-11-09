@@ -53,16 +53,20 @@
 
   "item.lights_perks.appraisal_artian": "Unknown Piece",
 
-  "item.lights_perks.artian_blade_crit": "Artian Blade",
+  "item.lights_perks.artian_blade_critical_chance": "Artian Blade",
+  "item.lights_perks.artian_blade_critical_damage": "Artian Blade",
   "item.lights_perks.artian_blade_raw": "Artian Blade",
 
-  "item.lights_perks.artian_wire_crit": "Artian Wire",
+  "item.lights_perks.artian_wire_critical_chance": "Artian Wire",
+  "item.lights_perks.artian_wire_critical_damage": "Artian Wire",
   "item.lights_perks.artian_wire_raw": "Artian Wire",
 
-  "item.lights_perks.artian_tube_crit": "Artian Tube",
-  "item.lights_perks.artian_tube_raw": "Artian Tube",
+  "item.lights_perks.artian_tubes_critical_chance": "Artian Tube",
+  "item.lights_perks.artian_tubes_critical_damage": "Artian Tube",
+  "item.lights_perks.artian_tubes_raw": "Artian Tube",
 
-  "item.lights_perks.artian_device_crit": "Artian Device",
+  "item.lights_perks.artian_device_critical_chance": "Artian Device",
+  "item.lights_perks.artian_device_critical_damage": "Artian Device",
   "item.lights_perks.artian_device_raw": "Artian Device",
 
   "block.lights_perks.appraisal_station": "Appraisal Station",

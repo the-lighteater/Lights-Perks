@@ -1,6 +1,7 @@
 package dot.lighteater.lights_perks;
 
 import com.mojang.logging.LogUtils;
+import dot.lighteater.lights_perks.artian.ArtianEffectLoader;
 import dot.lighteater.lights_perks.block.ModBlocks;
 import dot.lighteater.lights_perks.block.entity.ModBlockEntities;
 import dot.lighteater.lights_perks.item.LoadItems;
@@ -82,6 +83,7 @@ public class LightsPerks
         event.addListener(new PerkLoader());
         event.addListener(new BonusLoader());
         event.addListener(new SkillSetLoader());
+        event.addListener(new ArtianEffectLoader());
     }
 
     private void addRuntimeResourcePack(AddPackFindersEvent event) {

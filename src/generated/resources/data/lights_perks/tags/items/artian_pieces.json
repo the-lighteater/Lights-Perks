@@ -3,21 +3,37 @@
     "lights_perks:artian_device_raw",
     "lights_perks:artian_wire_raw",
     "lights_perks:artian_blade_raw",
-    "lights_perks:artian_tube_raw",
+    "lights_perks:artian_tubes_raw",
     {
-      "id": "lights_perks:artian_device_crit",
+      "id": "lights_perks:artian_device_critical_chance",
       "required": false
     },
     {
-      "id": "lights_perks:artian_wire_crit",
+      "id": "lights_perks:artian_wire_critical_chance",
       "required": false
     },
     {
-      "id": "lights_perks:artian_blade_crit",
+      "id": "lights_perks:artian_blade_critical_chance",
       "required": false
     },
     {
-      "id": "lights_perks:artian_tube_crit",
+      "id": "lights_perks:artian_tubes_critical_chance",
+      "required": false
+    },
+    {
+      "id": "lights_perks:artian_device_critical_damage",
+      "required": false
+    },
+    {
+      "id": "lights_perks:artian_wire_critical_damage",
+      "required": false
+    },
+    {
+      "id": "lights_perks:artian_blade_critical_damage",
+      "required": false
+    },
+    {
+      "id": "lights_perks:artian_tubes_critical_damage",
       "required": false
     }
   ]
