@@ -33,9 +33,25 @@ public class ModKeyBindings {
                     CATEGORY
             );
 
+    public static final KeyMapping CHARGE_BLADE_ADDITIONAL_KEYBIND =
+            new KeyMapping(
+                    "key.light_perks.charge_blade_keybind",
+                    GLFW.GLFW_KEY_R,
+                    CATEGORY
+            );
+
+    public static final KeyMapping CHARGE_BLADE_TOGGLE_AXE_MODE =
+            new KeyMapping(
+                    "key.light_perks.charge_blade_axe_mode_keybind",
+                    GLFW.GLFW_KEY_R,
+                    CATEGORY
+            );
+
     @SubscribeEvent
     public static void register(RegisterKeyMappingsEvent event) {
         event.register(OPEN_PERKS);
         event.register(TOGGLE_PERK_SUBMENU);
+        event.register(CHARGE_BLADE_ADDITIONAL_KEYBIND);
+        event.register(CHARGE_BLADE_TOGGLE_AXE_MODE);
     }
 }

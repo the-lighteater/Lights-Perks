@@ -28,11 +28,12 @@
   "item.lights_perks.resuscitate_perk": "Resuscitate Perk",
   "item.lights_perks.void_cleansed_perk": "Void Cleansed Perk",
 
-
   "key.categories.lights_perks": "Light's Perks Keybinds",
 
   "key.lights_perks.open_perks": "Opening Perk Menu",
   "key.lights_perks.perk_submenu": "Opening Skills Submenu",
+  "key.lights_perks.charge_blade_keybind": "Additional Key for Charge Blades for loading",
+  "key.lights_perks.charge_blade_axe_mode_keybind": "Additional Key for Charge Blades for toggling Axe Mode",
 
   "creativetab.lights_perks": "Light's Perks"
 }

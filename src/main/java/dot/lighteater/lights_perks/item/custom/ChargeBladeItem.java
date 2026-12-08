@@ -2,51 +2,66 @@ package dot.lighteater.lights_perks.item.custom;
 
 import com.github.alexthe666.citadel.repack.jcodec.common.DictionaryCompressor;
 import dot.lighteater.lights_perks.LightsPerks;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResultHolder;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.SwordItem;
-import net.minecraft.world.item.Tier;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.*;
+import net.minecraft.world.level.Level;
 
+import javax.swing.plaf.basic.BasicMenuUI;
 import java.util.HashMap;
 import java.util.Map;
 
 
 public class ChargeBladeItem extends SwordItem {
 
-    public enum ChargeBladeVialTypes {
-        EMPTY,
-        CHARGED,
-        OVERCHARGED
-    }
-
-    private int vialCount;
-    private float vialCharge;
-    private float vialChargeAmount = 20;
-
-    private Map<Integer, ChargeBladeVialTypes> vialMap = new HashMap<>(
-    );
-
     public ChargeBladeItem(Tier pTier, int pAttackDamageModifier, float pAttackSpeedModifier, Properties pProperties) {
         super(pTier, pAttackDamageModifier, pAttackSpeedModifier, pProperties);
-
-        for (int i = 0; i < 5; i++) {
-            vialMap.put(i, ChargeBladeVialTypes.EMPTY);
-        }
     }
 
     @Override
-    public boolean hurtEnemy(ItemStack pStack, LivingEntity pTarget, LivingEntity pAttacker) {
-        vialCharge += this.getDamage();
+    public InteractionResultHolder<ItemStack> use(Level pLevel, Player pPlayer, InteractionHand pUsedHand) {
+        ItemStack stack = pPlayer.getItemInHand(pUsedHand);
 
-        LightsPerks.LOGGER.debug("Vial Charge is {}, vial count is {}", vialCharge, vialChargeToVials());
+        if (pUsedHand != InteractionHand.MAIN_HAND) {
+            return InteractionResultHolder.pass(stack);
+        }
 
-        return super.hurtEnemy(pStack, pTarget, pAttacker);
+        if (ChargeBladeData.isShieldChargePending(stack)) {
+            return InteractionResultHolder.sidedSuccess(stack, pLevel.isClientSide);
+        }
 
+        if (!pLevel.isClientSide) {
+            pPlayer.getPersistentData().putLong(
+                    "lights_perks_guard_start",
+                    pLevel.getGameTime()
+            );
+        }
+
+        pPlayer.startUsingItem(pUsedHand);
+
+        return InteractionResultHolder.sidedSuccess(stack, pLevel.isClientSide);
     }
 
-    private int vialChargeToVials() {
-        int vials = (int) (vialCharge / vialChargeAmount);
+    @Override
+    public UseAnim getUseAnimation(ItemStack pStack) {
+        return UseAnim.BLOCK;
+    }
 
-        return Math.min(vials, 5);
+    @Override
+    public int getUseDuration(ItemStack pStack) {
+        return 7200;
+    }
+
+    @Override
+    public boolean hurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) {
+        if (!attacker.level().isClientSide) {
+            ChargeBladeData.addCharge(this.getDamage(), stack);
+        }
+
+        return super.hurtEnemy(stack, target, attacker);
+
     }
 }
